@@ -1,14 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lunoil.com/</loc></url>
-  <url><loc>https://lunoil.com/classic.html</loc></url>
-  <url><loc>https://lunoil.com/extreme.html</loc></url>
-  <url><loc>https://lunoil.com/guide.html</loc></url>
-  <url><loc>https://lunoil.com/shipping-returns.html</loc></url>
-  <url><loc>https://lunoil.com/warranty.html</loc></url>
-  <url><loc>https://lunoil.com/privacy.html</loc></url>
-  <url><loc>https://lunoil.com/terms.html</loc></url>
-  <url><loc>https://lunoil.com/watch-luno.html</loc></url>
-  <url><loc>https://lunoil.com/watch-extreme.html</loc></url>
-  <url><loc>https://lunoil.com/smart-glasses-guide.html</loc></url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://lunoil.com/</loc></url><url><loc>https://lunoil.com/black.html</loc></url><url><loc>https://lunoil.com/sand.html</loc></url><url><loc>https://lunoil.com/sig.html</loc></url></urlset>

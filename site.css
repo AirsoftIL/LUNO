@@ -118,6 +118,7 @@ dialog::backdrop{background:rgb(3 6 3/.56);backdrop-filter:blur(3px)}
 #photo img{width:100%;height:min(82dvh,800px);object-fit:contain;padding:26px}
 #photo button{bottom:auto;top:10px}
 @media(max-width:990px){
+ .caption h3{font-size:21px}
 .cards{gap:12px}.caption{padding-inline:14px}.line{gap:5px}.buy>span:last-child{font-size:14px;gap:4px}
 .layout{gap:4%}.price b{font-size:21px}.price del{font-size:14px}.price{gap:6px}
 }
